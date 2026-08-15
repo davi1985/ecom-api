@@ -20,7 +20,6 @@ func (app *application) mount() http.Handler {
 
 	// middleware
 	r.Use(middleware.RequestID)
-	r.Use(middleware.RealIP)
 	r.Use(middleware.Logger)
 	r.Use(middleware.Recoverer)
 
